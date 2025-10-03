@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Weather Admin Panel</title>
+<link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+<div class="sidebar">
+  <h2>Weather Admin</h2>
+  <a data-section="dashboard">Dashboard</a>
+  <a data-section="reports">Reports</a>
+  <a data-section="settings">Settings</a>
+</div>
+
+<div class="main">
+  <!-- Dashboard Section -->
+  <div id="dashboard" class="section active">
+    <h1>Weather Dashboard — <span id="cityName">Delhi</span></h1>
+    <div class="search">
+      <input type="text" id="cityInput" placeholder="Enter Indian city (e.g. Mumbai, Delhi)" aria-label="City name">
+      <button id="searchBtn">Search</button>
+      <div id="status" style="margin-left:8px;color:#374151"></div>
+    </div>
+    <div class="card-container">
+      <div class="card">
+        <h3>Temperature</h3>
+        <div class="today-row">
+          <img id="todayIcon" src="" alt="weather icon" aria-hidden="true" />
+          <p id="temp">-- °C</p>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Humidity</h3>
+        <p id="humidity">-- %</p>
+      </div>
+      <div class="card">
+        <h3>Condition</h3>
+        <p id="condition">--</p>
+      </div>
+      <div class="card">
+        <h3>Wind Speed</h3>
+        <p id="wind">-- km/h</p>
+      </div>
+    </div>
+
+    <!-- 7-Day Forecast Button -->
+    <button id="forecastBtn" style="padding:8px 14px;border-radius:6px;border:none;background:#2563eb;color:#fff;cursor:pointer;">Show 7-Day Forecast</button>
+
+    <!-- Forecast Container -->
+    <div id="forecastContainer"></div>
+    <div id="error" class="error" hidden></div>
+  </div>
+
+  <!-- Reports Section -->
+  <div id="reports" class="section">
+    <h1>Reports</h1>
+    <p>Weather reports and analytics will appear here.</p>
+  </div>
+
+  <!-- Settings Section -->
+  <div id="settings" class="section">
+    <h1>Settings</h1>
+    <p>Manage your preferences here.</p>
+  </div>
+</div>
+<script src="./js/script.js"></script>
+</body>
+</html>

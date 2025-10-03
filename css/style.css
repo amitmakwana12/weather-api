@@ -1,0 +1,166 @@
+style>* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: #f4f6f9;
+    color: #333;
+}
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 220px;
+    height: 100%;
+    background: #0f1724;
+    padding: 24px;
+    color: #fff;
+}
+
+.sidebar h2 {
+    font-size: 18px;
+    margin-bottom: 24px;
+    text-align: center;
+}
+
+.sidebar a {
+    display: block;
+    color: #c7d2fe;
+    margin: 12px 0;
+    text-decoration: none;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.sidebar a:hover {
+    color: #fff;
+}
+
+.main {
+    margin-left: 240px;
+    padding: 24px;
+}
+
+h1 {
+    font-size: 22px;
+    margin-bottom: 16px;
+}
+
+.section {
+    display: none;
+}
+
+.active {
+    display: block;
+}
+
+.search {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.search input {
+    width: 320px;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid #d1d5db;
+}
+
+.search button {
+    padding: 10px 14px;
+    border-radius: 8px;
+    border: none;
+    background: #1e40af;
+    color: #fff;
+    cursor: pointer;
+}
+
+.search button:hover {
+    background: #1e3a8a;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.card {
+    background: #fff;
+    padding: 16px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(2, 6, 23, 0.06);
+}
+
+.card h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.card p {
+    font-size: 18px;
+    color: #111827;
+}
+
+.today-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.today-row img {
+    width: 52px;
+    height: 52px;
+}
+
+#forecastContainer {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 12px;
+    margin-top: 16px;
+}
+
+.forecast-card {
+    background: #fff;
+    padding: 12px;
+    border-radius: 12px;
+    box-shadow: 0 1px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.forecast-card img {
+    width: 40px;
+    height: 40px;
+    margin-bottom: 6px;
+}
+
+.error {
+    margin-top: 12px;
+    color: #b91c1c;
+    font-weight: 600;
+}
+
+.loading {
+    opacity: 0.7;
+}
+
+@media (max-width:600px) {
+    .search input {
+        width: 100%;
+    }
+
+    .sidebar {
+        display: none;
+    }
+
+    .main {
+        margin-left: 12px;
+    }
+}
